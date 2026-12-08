@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/rooted-graphene/ota/releases/download/2026113001/tokay-2026113001-6539672-rootless.zip",
-    "location_csig": "https://github.com/rooted-graphene/ota/releases/download/2026113001/tokay-2026113001-6539672-rootless.zip.csig"
+    "location_ota": "https://github.com/rooted-graphene/ota/releases/download/2026120601/tokay-2026120601-bc46a7e-rootless.zip",
+    "location_csig": "https://github.com/rooted-graphene/ota/releases/download/2026120601/tokay-2026120601-bc46a7e-rootless.zip.csig"
   }
 }
