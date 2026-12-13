@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/rooted-graphene/ota/releases/download/2026120601/tangorpro-2026120601-bc46a7e-magisk-v31.1.zip",
-    "location_csig": "https://github.com/rooted-graphene/ota/releases/download/2026120601/tangorpro-2026120601-bc46a7e-magisk-v31.1.zip.csig"
+    "location_ota": "https://github.com/rooted-graphene/ota/releases/download/2026121001/tangorpro-2026121001-883c41b-magisk-v31.1.zip",
+    "location_csig": "https://github.com/rooted-graphene/ota/releases/download/2026121001/tangorpro-2026121001-883c41b-magisk-v31.1.zip.csig"
   }
 }
