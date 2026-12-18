@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/rooted-graphene/ota/releases/download/2026121001/stallion-2026121001-883c41b-rootless.zip",
-    "location_csig": "https://github.com/rooted-graphene/ota/releases/download/2026121001/stallion-2026121001-883c41b-rootless.zip.csig"
+    "location_ota": "https://github.com/rooted-graphene/ota/releases/download/2026121601/stallion-2026121601-a151cfd-rootless.zip",
+    "location_csig": "https://github.com/rooted-graphene/ota/releases/download/2026121601/stallion-2026121601-a151cfd-rootless.zip.csig"
   }
 }
