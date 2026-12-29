@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/rooted-graphene/ota/releases/download/2026121601/caiman-2026121601-ae25470-pixincreate-v31.0-3.zip",
-    "location_csig": "https://github.com/rooted-graphene/ota/releases/download/2026121601/caiman-2026121601-ae25470-pixincreate-v31.0-3.zip.csig"
+    "location_ota": "https://github.com/rooted-graphene/ota/releases/download/2026122601/caiman-2026122601-3a4cf40-pixincreate-v31.0-3.zip",
+    "location_csig": "https://github.com/rooted-graphene/ota/releases/download/2026122601/caiman-2026122601-3a4cf40-pixincreate-v31.0-3.zip.csig"
   }
 }
